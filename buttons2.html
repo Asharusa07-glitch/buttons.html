@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+</head>
+<body>
+    <h1>AGE COUNTER</h1>
+    <h1 id = "age_counter">18</h1>
+    <button id = "increase_age">Birthday</button>
+    <button id = "decrease_age">Go Back One Year</button>
+</body>
+<script>
+    let agecounterH1 = document.querySelector("#age_counter")
+    let birthdayBtn = document.querySelector("#increase_age")
+    let backBtn = document.querySelector("#decrease_age")
+
+    let age_counter = agecounterH1.innerHTML
+
+    let incrementAge = () => {
+        age_counter++
+        agecounterH1.innerHTML = age_counter
+    }
+    let decrementAge = () => {
+        age_counter--
+        agecounterH1.innerHTML = age_counter
+    }
+    birthdayBtn.addEventListener("click", incrementAge)
+    backBtn.addEventListener("click", decrementAge)
+</script>
+</html>

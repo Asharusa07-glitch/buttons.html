@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+</head>
+<body>
+    <h1>STUDENT MARKS COUNTER</h1>
+    <h1 id = "marks">50</h1>
+    <button id = "add_marks">ADD MARKS</button>
+    <button id = "deduct_marks">DEDUCT MARKS</button>
+</body>
+<script>
+    let marksH1 = document.querySelector("#marks")
+    let addmarksBtn = document.querySelector("#add_marks")
+    let deductmarksBtn = document.querySelector("#deduct_marks")
+
+    let marks = Number(marksH1.innerHTML)
+
+
+    let increment = () => {
+        marks += 5
+        marksH1.innerHTML = marks
+    }
+    let decrement = () => {
+        marks -= 5
+        marksH1.innerHTML = marks
+    }
+    addmarksBtn.addEventListener("click", increment)
+    deductmarksBtn.addEventListener("click", decrement)
+</script>
+</html>

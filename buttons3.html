@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment</title>
+</head>
+<body>
+    <h1>LIGHT BULB STATUS</h1>
+    <h1 id="bulb-status">Bulb is OFF</h1>
+    <button id="btn-on">Turn ON</button>
+    <button id="btn-off">Turn OFF</button>
+</body>
+<script>
+        let bulbHeading = document.querySelector("#bulb-status")
+        let turnOnBtn = document.querySelector("#btn-on")
+        let turnOffBtn = document.querySelector("#btn-off")
+
+
+        let turnOn = () => {
+            bulbHeading.innerHTML = "Bulb is ON"
+        }
+        let turnOff = () => {
+            bulbHeading.innerHTML = "Bulb is OFF"
+        }
+        turnOnBtn.addEventListener("click", turnOn)
+        turnOffBtn.addEventListener("click", turnOff)
+</script>
+</html>
